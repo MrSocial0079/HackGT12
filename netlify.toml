@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# Use Netlify Next.js plugin to handle SSR/ISR/routing
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
